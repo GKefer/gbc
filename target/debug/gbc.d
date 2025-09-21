@@ -1,0 +1,1 @@
+C:\Users\losen\Desktop\gbc\target\debug\gbc.exe: C:\Users\losen\Desktop\gbc\src\Timer.rs C:\Users\losen\Desktop\gbc\src\cart.rs C:\Users\losen\Desktop\gbc\src\cpu.rs C:\Users\losen\Desktop\gbc\src\cycle.rs C:\Users\losen\Desktop\gbc\src\main.rs C:\Users\losen\Desktop\gbc\src\mmu_bus.rs
